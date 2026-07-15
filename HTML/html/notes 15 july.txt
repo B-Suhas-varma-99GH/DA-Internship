@@ -1,0 +1,23 @@
+Steps to push entire code to GITHUB:
+    Step 1:(follow)
+        -open working project folder in cmd 
+        -initialize the git by passing a command "git init"
+
+    Step 2:(follow)
+        -add all files to commit by passing a command "git add ."
+        or git add index.html
+
+    Step 3:
+        -commit all files to specific message git commit -m "msg".
+
+    Step 4:
+        -choose branch
+            git branch -M branchName
+
+    Step 5:
+        -add github repo origin url
+            git remote add origin url
+
+    Step 6:(follow)
+        -push committed to github repo
+        -git push origin branchName 

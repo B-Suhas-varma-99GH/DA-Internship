@@ -1,0 +1,145 @@
+WEB APPLICATION:
+---------------
+            ->any application that will be run in browsers is called as web application.
+            ->types:
+                1.Static web application:
+                    ->Any web application doesn't have functionalities.
+                    ->to build static web application we used only HTML and CSS.
+
+                2.Dynamic web application:
+                    ->Any web application have functionalities.
+                    ->to build dynamic web application we use HTML and CSS and Javascript.
+
+
+    Web pages:-
+    ----------
+            ->HTML documents is called as a web pages.
+
+    Web site:-
+    ---------
+            ->collection of web pages is called as web site.
+
+    Web server:-
+    -----------
+            ->collection of websites is known as a web server.
+            ->web server will understand only IP address.
+            
+
+
+
+HTML:-
+------
+     ->HTML stands for Hyper text markup language used to build structure of web pages.
+     ->introduced in 1991 and previously SGML language is used.
+     ->present version of HTML is HTML5.
+     ->HTML contains series of elements.
+
+HTML Boiler Plate/HTML structure:-
+---------------------------------
+Tags:-
+------
+    ->tags are the predefined words which are enclosed with both opening and closing angular brackets.
+    ex:<html>,<body>,<title>,...
+
+    Types:
+        1.Paired tags:
+            ->any tags having both opening and closing tags.
+            ex:<html></html>, <body></body>, <title></title>, <div></div>, <p></p>,
+
+            -heading tags:
+                <h1> </h1>
+                <h2> </h2>
+                <h3> </h3>
+                <h4> </h4>
+                <h5> </h5>
+                <h6> </h6>
+
+            -formatting tags:
+                <b></b>                ->bold
+                <i> </i>               ->italic/emphasis
+                <strong> </strong>     ->bold
+                <em> </em>             ->italic
+                <u> </u>               ->underline
+                <strike> </strike>     ->line thought
+                <mark> </mark>         ->highlight text
+                <sub> </sub>           ->subscript
+                <sup> </sup>           ->superscript
+                <centre> </centre>     ->
+                <marquee></marquee>    ->scroll the content
+                
+
+        2.Unpaired tags/self closing tags:
+            ->Any tags having only opening tag.
+            ->ex: <meta>,<hr>,<br>,<input>,<col>... etc
+
+
+List in HTML:-
+-------------
+        ->List are used to display items or data in structured format.
+        ->Types:
+             1.ordered List:
+                  -><or></or> represents the ordered List
+                  -><ol></ol> contains list items (<li></li>)
+                ordered list attributes:
+                    1.type:1,A,a,I,i
+                    2.start
+                    3.reversed
+             2.unordered list:
+                  -><ul></ul> represents the unordered List
+                  -><ul></ul> contains list items (<li></li>)
+                unordered list attributes:
+                    1.type:none,circle,square,rectangle,disc..
+             3.Description list:
+                    -><dl></dl>     -Description list
+                    -><dt></dt>     -Description term
+                    -><dd></dd>     -Description data
+             4.Nested list:
+                    ->list having another list.
+
+            NOTE:
+            CTR+SPACE to get suggestions.
+
+Forms in HTML:-
+--------------
+        ->Forms are used to collect user information digitally.
+        ->to design form we have form tags:
+            1.<form></form>
+            2.<field></field>       -to display form    
+            3.<legend></legend>     -to label form
+            4.<label></label>       -to label input
+            5.<input>               -to collect input from user
+            6.<select></select>     -to display dropdown option
+            7.<textarea></textarea> -to display flexible input 
+            8.<button></button>
+
+JAVA SCRIPT:-
+------------
+        ->JS is a scripting language as well as programming language.
+        ->use of Javascript:
+            1.we can build dynamic web pages.
+            2.we can add functionality to the we applications.
+            3.we can achieve DOM(document object model) functionalities.
+            4.using JS we can manipulate HTML and CSS.
+            5.we can fetch data from server(API) and we can send data to server.
+
+Implementation of JS:-
+---------------------
+            ->Inline JS
+            ->Internal JS
+            ->External JS
+
+Data Types:-
+------------
+        ->Primitive datatype:
+            1.string
+            2.number
+            3.boolean
+            4.null
+            5.undefine
+            6.symbol
+            7.bigint
+        ->Non Primitive / referential datatype(mutable in nature):
+            1.arrays
+            2.objects
+            3.functions
+            4.class types
